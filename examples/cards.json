@@ -1,0 +1,23 @@
+[
+  {
+    "tweet": 3,
+    "line": "Keep the caveat\nnext to the claim.",
+    "attribution": "Thread Forge",
+    "format": "square",
+    "theme": "light"
+  },
+  {
+    "tweet": 4,
+    "line": "Match the writer's\nrhythm. Keep the\nsource's claims.",
+    "attribution": "Thread Forge",
+    "format": "square",
+    "theme": "dark"
+  },
+  {
+    "tweet": 5,
+    "line": "Write the thread\nfirst. Then pick\nthe card lines.",
+    "attribution": "Thread Forge",
+    "format": "portrait",
+    "theme": "dark"
+  }
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="${height}" viewBox="0 0 1080 ${height}">
+  <rect width="1080" height="${height}" fill="#F7F5EE"/>
+  <rect x="48" y="48" width="984" height="${frame_height}" rx="24" fill="none" stroke="#CDD4C7" stroke-width="2"/>
+  <path d="M104 161H976 M104 ${footer_rule}H976" fill="none" stroke="#CDD4C7" stroke-width="2"/>
+  <rect x="104" y="100" width="38" height="38" rx="19" fill="#CAEF55"/>
+  <path d="M115 127l16-16m-12 0h12v12" fill="none" stroke="#172118" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="DejaVu Sans Mono, monospace">
+    <text x="104" fill="#172118" font-size="${font_size}" font-weight="700">${line_spans}</text>
+    <g fill="#4F5B50" font-size="25">
+      <text x="104" y="${footer_baseline}">${attribution}</text>
+      <text x="976" y="${footer_baseline}" text-anchor="end">POST ${tweet}</text>
+    </g>
+  </g>
+</svg>
